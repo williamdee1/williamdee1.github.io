@@ -616,6 +616,18 @@ section {
   margin-bottom: 10px;
 }
 
+#publications .resume-item h4 {
+  line-height: 24px;
+}
+
+#publications .resume-item h4 a {
+  color: #2c4964;
+}
+
+#publications .resume-item h4 a:hover {
+  color: #d43076;
+}
+
 .resume .resume-item h5 {
   font-size: 16px;
   background: #e4ebf3;
